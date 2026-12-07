@@ -12,10 +12,10 @@ Je conçois et développe des sites web, des applications et des logiciels de ge
 
 #### Stack
 
-React · Next.js · TypeScript · Tailwind CSS · Node.js · Supabase · PostgreSQL · Vercel · PWA
+React · Next.js · TypeScript · Tailwind CSS · Node.js · Java · Spring Boot · Microservices · Supabase · PostgreSQL · Vercel · PWA
 
 #### Me contacter
 
 - Site : [yamnova.com/emmanuel-junior-yamkam](https://yamnova.com/emmanuel-junior-yamkam)
-- LinkedIn : [Emmanuel Junior Yamkam](https://www.linkedin.com/in/emmanuel-junior-yamkam-42a66a328/)
+- LinkedIn : [Emmanuel Junior Yamkam](https://www.linkedin.com/in/emmanuel-junior-yamkam/)
 - E-mail : [contact@yamnova.com](mailto:contact@yamnova.com)
